@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.1.1 for Windows
+## Download v10.2.0 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
 
@@ -12,7 +12,7 @@ Review Slippi replays, see your inputs frame by frame, and turn your best plays 
 
 Choose **Main** above for the full set of tools in one window. No GitHub account needed. The **Patch** ZIPs are for the in-app updater only. GitHub’s **Source code** links contain this download page.
 
-**Already using v10 or v10.1?** Open **Updates** → **Check now** → **Small update** → **Download**. Finish any jobs, then click **Launch Studio**. Use the new folder next time.
+**Already using v10?** Open **Updates** → **Check now** → **Small update** → **Download**. Finish any jobs, then click **Launch Studio**. Use the new folder next time.
 
 **Upgrading from v9 or earlier?** Download the app once using one of the links above. Finish active jobs, then extract to a new folder. Use the same Windows account to keep your library.
 
@@ -24,12 +24,22 @@ Choose **Main** above for the full set of tools in one window. No GitHub account
 
 The app uses a local Edge or Chrome window. The Windows build is unsigned. Only download from this official release page. If you want to verify a download, compare its SHA-256 digest with the checksums linked above.
 
+## Make a combo video
+
+Open **Combo Studio**. Add videos or choose **Shared clips → Open in → Combo Studio**. Drag clips into order, trim their edges and press **S** to split at the playhead.
+
+Add a song and tap **M** as you listen to mark moments. You choose the timing, camera moves, titles and fades. Press **Ctrl+S** to save a project on your PC. Choose **Projects** to reopen it or **Export MP4** to finish.
+
+Combo Studio replaces Montage Factory. In the Full download, the separate launcher keeps the filename **Montage Factory.exe** so older installations can update.
+
 ## What to try first
 
 | I want to… | Open |
 | --- | --- |
 | See button presses and analog sticks at a specific hit | **Ghost Inputs** |
 | Show only held inputs | **Ghost Inputs** → **Input display** → **Buttons + sticks** → **Order** → **Current inputs only** |
+| Find an achievement clip by matchup and date | **Achievement Arcade** → click the count on the badge → choose a clip |
+| Put inputs over the full picture | **Ghost Inputs** → **Input display** → **Overlay inputs on gameplay** → **Keep original video size** |
 | Pick a HUD without artwork | **Theme Studio** → choose one of 13 HUDs → **Apply** |
 | Find unusual combos or close calls | **Combo Finder** |
 | Export one cut for desktop and phone | **Melee Clipper** → **Dual export** |
@@ -44,7 +54,7 @@ Full-match capture defaults to 1080p60. Open **Performance** → **Balanced** an
 
 ## Privacy, updates and support
 
-Replays, saved cuts, preferences and exports stay on your computer. Studio tools on the same Windows account share a local library. Use separate Windows accounts for separate libraries on a shared PC.
+Replays, saved cuts, projects, preferences and exports stay on your computer. Use v10.2.0 or newer for storage cleanup so it recognizes saved project media. Studio tools on the same Windows account share a local library. Use separate Windows accounts for separate libraries on a shared PC.
 
 Only **Hashmanessbm** publishes official releases here. Open **Updates** below Activity to check for new versions. You can turn off daily checks. Downloads start when you choose one.
 
