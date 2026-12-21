@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Find an existing report
+    url: https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue
+    about: Search open and closed reports. Add a thumbs-up to a matching report.
+  - name: Check the latest release
+    url: https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest
+    about: Check your version and see whether a newer build is available.

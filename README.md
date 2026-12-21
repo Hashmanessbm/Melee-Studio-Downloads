@@ -38,7 +38,7 @@ Replays, saved cuts, preferences and exports stay on your computer. Studio tools
 
 Only **Hashmanessbm** publishes official releases here. To update, close Studio, extract the latest download into a new folder and open it under the same Windows account. Keep the older folder until you have checked your installation.
 
-[Report a bug or suggest an improvement](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues/new). Issues are public. Include the app version and steps to reproduce. Keep replays, game files and private details out of your report.
+[Search existing reports](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue) and add a 👍 to a matching report. You can also [report a bug](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues/new?template=bug.yml), [suggest an improvement](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues/new?template=idea.yml) or [propose a fix](CONTRIBUTING.md). Issues are public. Leave out replays, game files and private details.
 
 ## Source and notices
 

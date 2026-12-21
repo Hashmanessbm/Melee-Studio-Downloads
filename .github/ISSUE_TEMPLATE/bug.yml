@@ -1,0 +1,72 @@
+name: Report a bug
+description: Tell us what went wrong and how to reproduce it.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing bugs](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue%20label%3Abug) first. If you find a match, add a 👍 to the original report and comment with any new details.
+
+        **This report will be public.** Leave out replay files, clips, game images (ISO/GCM), personal tags, file paths, passwords, tokens and private links.
+  - type: input
+    id: version
+    attributes:
+      label: Melee Studio version
+      description: Check the version number in Studio or on the release page. If an update failed, include both versions.
+      placeholder: "10.0.0, Main ZIP"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did the problem happen?
+      options:
+        - Startup or installation
+        - Updates
+        - Replay library or syncing
+        - Shared clips or storage
+        - Capture setup or Dolphin
+        - Exporting or background rendering
+        - Combo Finder
+        - Ghost Inputs
+        - Melee Clipper
+        - Combo Cinema
+        - Rhythm Arcade
+        - Combo Anatomy
+        - Retro Broadcast
+        - Theme Studio
+        - Vertical Arcade
+        - Montage Factory
+        - Melee DNA
+        - Rival Tracker
+        - Punish Optimizer
+        - Melee Wrapped
+        - Achievement Arcade
+        - Other or multiple tools
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the buttons or settings you used. If this is specific to one matchup, name the characters and stage.
+      placeholder: |
+        1. Open Ghost Inputs with a video.
+        2. Set the end handle to frame 90.
+        3. Choose Preview clip.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include any error message with private details removed. Mention whether this happens every time.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Windows and playback setup
+      description: Include your Windows version and browser. For rendering problems, add your graphics card, performance mode and Slippi Playback version if known.
+      placeholder: "Windows 11, Edge, Balanced"
