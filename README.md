@@ -4,13 +4,15 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10 for Windows
+## Download v10.1 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
 
 [Full package with separate launchers](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Full.zip) · [All releases](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases) · [SHA-256 checksums](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/SHA256SUMS.txt)
 
 Choose **Main** above for the full set of tools in one window. No GitHub account needed. The **Patch** ZIPs are for the in-app updater only. GitHub’s **Source code** links contain this download page.
+
+**Already using v10?** Open **Updates** → **Check now** → **Small update** → **Download**. Finish any jobs, then click **Launch Studio**. Use the new folder next time.
 
 **Upgrading from v9 or earlier?** Download the app once using one of the links above. Finish active jobs, then extract to a new folder. Use the same Windows account to keep your library.
 
@@ -27,12 +29,15 @@ The app uses a local Edge or Chrome window. The Windows build is unsigned. Only 
 | I want to… | Open |
 | --- | --- |
 | See button presses and analog sticks at a specific hit | **Ghost Inputs** |
+| Show only held inputs | **Ghost Inputs** → **Input display** → **Buttons + sticks** → **Order** → **Current inputs only** |
 | Find unusual combos or close calls | **Combo Finder** |
 | Export one cut for desktop and phone | **Melee Clipper** → **Dual export** |
 | Review my season or build a highlight movie | **Melee Wrapped** |
 | Practice missed techs or L-cancels | **Melee DNA** |
 
 To capture gameplay from a replay, open **Capture setup**, choose [Slippi Playback Dolphin](https://slippi.gg/downloads) and your own US NTSC 1.02 Melee game file, then run **Test capture**. Neither the game nor the emulator is included. You can also use an existing recording. For details, open **Support Files → User Guide.txt**.
+
+Full-match capture defaults to 1080p60. Open **Performance** → **Balanced** and check **Keep v10 behavior** for the previous settings. For automatic imports, choose your Slippi folder in **Capture setup** and turn on **Auto-sync new games** in **Replay library**.
 
 ## Privacy, updates and support
 
