@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.2.0 for Windows
+## Download v10.2.1 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
 
@@ -23,6 +23,12 @@ Choose **Main** above for the full set of tools in one window. No GitHub account
 3. Click **Add replays**, select your singles `.slp` files and choose your player. Press **Ctrl + K** to find any tool.
 
 The app uses a local Edge or Chrome window. The Windows build is unsigned. Only download from this official release page. If you want to verify a download, compare its SHA-256 digest with the checksums linked above.
+
+## Watch a replay without recording it
+
+Open **Capture setup** and choose your own uncompressed US NTSC 1.02 Melee ISO or GCM. Unrendered replays use **Silhouettes** by default. Fighter data loads once per session. Without a compatible image, Studio uses **Dots**. Switch views above the player at any time.
+
+The six tournament stages use plain collision lines. Moving platforms can be approximate and some surfaces are hidden when replay data is missing. Choose **Dolphin** for the original gameplay and camera.
 
 ## Make a combo video
 

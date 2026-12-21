@@ -1,6 +1,6 @@
-# Melee Studio 10.2.0 components
+# Melee Studio 10.2.1 components
 
-The Main and Full ZIPs include the same Melee Studio application. Full adds 14 optional launchers. The smaller Patch ZIPs omit FFmpeg. The updater verifies your installed encoder against the new release before reusing it. Open **Support Files → About → Source.zip** for the application source and build inputs. Read **desktop → BUILD.txt** inside that archive to build the desktop editions. The optional model viewer uses data from the player's own game file. Its source and dependency notices are in the archive.
+The Main and Full ZIPs include the same Melee Studio application. Full adds 14 optional launchers. The smaller Patch ZIPs omit FFmpeg. The updater verifies your installed encoder against the new release before reusing it. Open **Support Files → About → Source.zip** for the application source and build inputs. Read **desktop → BUILD.txt** inside that archive to build the desktop editions. The Silhouettes view reads fighter data from the player's own game image. Its source and dependency notices are in the archive.
 
 ## Video encoder
 

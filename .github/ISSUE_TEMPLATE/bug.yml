@@ -14,7 +14,7 @@ body:
     attributes:
       label: Melee Studio version
       description: Check the version number in Studio or on the release page. If an update failed, include both versions.
-      placeholder: "10.0.0, Main ZIP"
+      placeholder: "10.2.1, Main ZIP"
     validations:
       required: true
   - type: dropdown
