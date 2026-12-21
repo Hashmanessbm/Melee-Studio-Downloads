@@ -4,13 +4,15 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download for Windows
+## Download v10 for Windows
 
-**[Download Melee Studio](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
+**[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
 
 [Full package with separate launchers](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Full.zip) · [All releases](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases) · [SHA-256 checksums](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/SHA256SUMS.txt)
 
-Choose one ZIP. You can download and run the app without a GitHub account. The green **Code** button and GitHub's **Source code** links contain this download page.
+Choose **Main** above for the full set of tools in one window. No GitHub account needed. The **Patch** ZIPs are for the in-app updater only. GitHub’s **Source code** links contain this download page.
+
+**Upgrading from v9 or earlier?** Download the app once using one of the links above. Finish active jobs, then extract to a new folder. Use the same Windows account to keep your library.
 
 ## Start in three steps
 
@@ -36,7 +38,9 @@ To capture gameplay from a replay, open **Capture setup**, choose [Slippi Playba
 
 Replays, saved cuts, preferences and exports stay on your computer. Studio tools on the same Windows account share a local library. Use separate Windows accounts for separate libraries on a shared PC.
 
-Only **Hashmanessbm** publishes official releases here. To update, close Studio, extract the latest download into a new folder and open it under the same Windows account. Keep the older folder until you have checked your installation.
+Only **Hashmanessbm** publishes official releases here. Open **Updates** below Activity to check for new versions. You can turn off daily checks. Downloads start when you choose one.
+
+When available, **Small update** reuses your video encoder. **Full download** includes everything for your edition. Both create a new folder beside your current one. Launch the new copy when your jobs finish, then update any shortcuts.
 
 [Most requested bug fixes](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue%20is%3Aopen%20label%3Abug%20sort%3Areactions-%2B1-desc) · [Most requested improvements](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue%20is%3Aopen%20label%3Aenhancement%20sort%3Areactions-%2B1-desc)
 
@@ -44,4 +48,4 @@ Only **Hashmanessbm** publishes official releases here. To update, close Studio,
 
 ## Source and notices
 
-Both ZIPs include the matching application source, build instructions and third-party license notices under **Support Files → About**. See [component details](COMPONENTS.md) for the separate video encoder. Melee Studio is an independent tool.
+Both complete ZIPs include the matching application source, build instructions and third-party license notices under **Support Files → About**. See [component details](COMPONENTS.md) for the separate video encoder. Melee Studio is an independent tool.
