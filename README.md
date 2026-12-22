@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.3.7 for Windows
+## Download v10.3.8 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -27,6 +27,8 @@ The app uses a local Edge or Chrome window. The Windows build is unsigned. Only 
 ## Sync your replays
 
 For a whole library, select your Slippi folder in **Capture setup**, then choose **Replay library → Scan Slippi folder → All → Import**. For individual games, click **Add replays**. You can use other tools while Studio saves each match. Keep the app open until **Activity** finishes.
+
+Open **Activity** to see the current replay task, the file count and an estimated time remaining when available. If you select files during a library refresh, Studio imports them when the refresh finishes. Choose **Search all** in large menus to find a player, opponent or replay.
 
 Leave **Performance** on **Balanced** for faster imports. Choose **Eco** if you need to reduce CPU use. To use the previous sync method, select **Balanced** and check **Keep v10 behavior**.
 
