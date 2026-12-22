@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.3.2 for Windows
+## Download v10.3.3 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -29,6 +29,12 @@ The app uses a local Edge or Chrome window. The Windows build is unsigned. Only 
 Open **Capture setup** and choose your own uncompressed US NTSC 1.02 Melee ISO or GCM. Unrendered replays use **Silhouettes** by default. Fighter data loads once per session. Without a compatible image, Studio uses **Dots**. Switch views above the player at any time.
 
 The six tournament stages use plain collision lines. Moving platforms can be approximate and some surfaces are hidden when replay data is missing. Choose **Dolphin** for the original gameplay and camera.
+
+## Render just a combo
+
+In **Combo Finder**, select a result and click **Open in Ghost Inputs**. Choose **Load combo gameplay** or **View → Dolphin · combo**. You get up to two extra seconds on each side to adjust the green handles. **Export MP4** saves only the selection.
+
+For more room, choose **View → Dolphin · full match**. Opening a replay directly from your library still prepares the whole game when you choose Dolphin.
 
 ## Make a combo video
 
