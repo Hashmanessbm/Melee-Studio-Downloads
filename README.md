@@ -4,9 +4,9 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.2.1 for Windows
+## Download v10.3.2 for Windows
 
-**[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 14 tools in one app
+**[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
 [Full package with separate launchers](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Full.zip) · [All releases](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases) · [SHA-256 checksums](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/SHA256SUMS.txt)
 
@@ -43,14 +43,19 @@ Combo Studio replaces Montage Factory. In the Full download, the separate launch
 | I want to… | Open |
 | --- | --- |
 | See button presses and analog sticks at a specific hit | **Ghost Inputs** |
-| Show only held inputs | **Ghost Inputs** → **Input display** → **Buttons + sticks** → **Order** → **Current inputs only** |
+| Show only held inputs | **Ghost Inputs** → **Input display** → **Buttons** |
 | Find an achievement clip by matchup and date | **Achievement Arcade** → click the count on the badge → choose a clip |
 | Put inputs over the full picture | **Ghost Inputs** → **Input display** → **Overlay inputs on gameplay** → **Keep original video size** |
 | Pick a HUD without artwork | **Theme Studio** → choose one of 13 HUDs → **Apply** |
+| Find my fastest stretches of play | **Speed Lab** → pick a window from 1 to 60 seconds → **Find moments** |
+| Rank combos by inputs per minute | **Combo Finder** → **Highest IPM** or **Lowest IPM** |
+| Pick the fighters shown in both achievement views | **Achievement Arcade** → **Main list** → click **+** beside a fighter |
 | Find unusual combos or close calls | **Combo Finder** |
 | Export one cut for desktop and phone | **Melee Clipper** → **Dual export** |
 | Review my season or build a highlight movie | **Melee Wrapped** |
 | Practice missed techs or L-cancels | **Melee DNA** |
+
+**Ghost Inputs** starts with **Input display**. Choose **Buttons** to show only the inputs you’re pressing. Turn on **Keep both sticks visible** if you want them displayed at rest. To keep the video at its original size without a background behind the inputs, use **Overlay inputs on gameplay** with **HUD Only**.
 
 **HUD Only** is the default. **Show art** starts off and stays off as you change themes. Turn it on under the preview for scene palettes. To use an applied design in Ghost Inputs, set **Theme** to **Theme Studio**. To include its artwork, set **Pixel art** to **Theme default**.
 
