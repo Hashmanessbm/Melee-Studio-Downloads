@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.3.3 for Windows
+## Download v10.3.4 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -23,6 +23,18 @@ Choose **Main** above for the full set of tools in one window. No GitHub account
 3. Click **Add replays**, select your singles `.slp` files and choose your player. Press **Ctrl + K** to find any tool.
 
 The app uses a local Edge or Chrome window. The Windows build is unsigned. Only download from this official release page. If you want to verify a download, compare its SHA-256 digest with the checksums linked above.
+
+## If your replay list looks empty
+
+1. Open **Replay library → Check library** to count saved replay copies and check your settings.
+2. Keep **Remember replays on this PC** on. Click **Recover replays** to rebuild missing or damaged entries from saved copies.
+3. For games still missing, choose **Scan Slippi folder → All → Import** or use **Choose folder** to select your original .slp folder. Studio skips duplicates.
+
+If a folder sync stops early, select **Resume folder sync** when offered and confirm the range. If a save fails, choose **Retry saving** before closing Studio.
+
+## Change the homepage
+
+Open **Overview** and use **Show art** in the top right. The homepage starts without artwork and remembers your choice separately from video themes.
 
 ## Watch a replay without recording it
 
