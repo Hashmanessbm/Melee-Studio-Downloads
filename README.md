@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.3.5 for Windows
+## Download v10.3.6 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -68,7 +68,7 @@ Combo Studio replaces Montage Factory. In the Full download, the separate launch
 | --- | --- |
 | See button presses and analog sticks at a specific hit | **Ghost Inputs** |
 | Show only held inputs | **Ghost Inputs** → **Input display** → **Buttons** |
-| Find an achievement clip by matchup and date | **Achievement Arcade** → click the count on the badge → choose a clip |
+| Find an achievement clip by matchup and date | **Achievement Arcade** → click an earned card, title, icon or count → choose a clip |
 | Put inputs over the full picture | **Ghost Inputs** → **Input display** → **Overlay inputs on gameplay** → **Keep original video size** |
 | Pick a HUD without artwork | **Theme Studio** → choose one of 13 HUDs → **Apply** |
 | Find my fastest stretches of play | **Speed Lab** → pick a window from 1 to 60 seconds → **Find moments** |
