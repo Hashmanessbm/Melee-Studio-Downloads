@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.3.9 for Windows
+## Download v10.4.0 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -51,6 +51,8 @@ Open **Overview** and use **Show art** in the top right. The homepage starts wit
 ## Watch a replay without recording it
 
 Open **Capture setup** and choose your own uncompressed US NTSC 1.02 Melee ISO or GCM. Unrendered replays use **Silhouettes** by default. Fighter data loads once per session. Without a compatible image, Studio uses **Dots**. Switch views above the player at any time.
+
+For movement review, choose **Fixed** and step through a roll or turnaround. **Dots** shows the position recorded by Slippi. In **Silhouettes**, a fighter can lean past that point. Some poses are estimates when a replay lacks animation details. Use **Dolphin** to check the original motion.
 
 The six tournament stages use plain collision lines. Moving platforms can be approximate and some surfaces are hidden when replay data is missing. Choose **Dolphin** for the original gameplay and camera.
 
