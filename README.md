@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.4.0 for Windows
+## Download v10.5.0 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -98,6 +98,8 @@ Combo Studio replaces Montage Factory. In the Full download, the separate launch
 **HUD Only** is the default. **Show art** starts off and stays off as you change themes. Turn it on under the preview for scene palettes. To use an applied design in Ghost Inputs, set **Theme** to **Theme Studio**. To include its artwork, set **Pixel art** to **Theme default**.
 
 To capture gameplay from a replay, open **Capture setup**, choose [Slippi Playback Dolphin](https://slippi.gg/downloads) and your own US NTSC 1.02 Melee game file, then run **Test capture**. Neither the game nor the emulator is included. You can also use an existing recording. For details, open **Support Files → User Guide.txt**.
+
+Choose **Performance** → **Fast Dolphin** for faster 528p60 recordings with audio. For full matches, you can also try OpenGL in the current window. A silent preview may appear while recording. Wait for the finished video to check sound and step through frames.
 
 Full-match capture defaults to 1080p60. Open **Performance** → **Balanced** and check **Keep v10 behavior** for the previous settings. For automatic imports, choose your Slippi folder in **Capture setup** and turn on **Auto-sync new games** in **Replay library**.
 
