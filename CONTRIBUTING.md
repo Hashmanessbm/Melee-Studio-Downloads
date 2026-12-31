@@ -10,8 +10,8 @@
 
 ## Suggest a code fix
 
-The matching application source is in the Windows download under **Support Files → About → Source.zip**. See **desktop → BUILD.txt** inside that archive for build instructions and check the included component licenses.
+[Browse the application source](source/) and read the [build and verification guide](source/README.md#rebuild-the-windows-app). Use the matching version when reporting a problem.
 
-If you've found a possible fix, comment on the matching issue with the release version, the affected file and function, a short description of the change, and how you tested it. A small code example or test case can help. Keep compiled programs and replacement ZIPs out of comments.
+For a code change, fork this repository and open a focused pull request against the files under `source/`. Tell us what changed, how to reproduce the issue and which checks you ran. Edit the original source files and leave generated files, `Source.zip`, executables, game files and personal data out of your proposal. Check the relevant [component notices](COMPONENTS.md).
 
-This repository hosts downloads, documentation and community reports. The maintainer reviews suggestions and decides which changes ship. Only **Hashmanessbm** publishes official releases.
+The maintainer reviews proposals and decides what ships in a future version. A pull request or a fork cannot update anyone's installed copy. Only **Hashmanessbm** publishes official builds on the [releases page](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases).

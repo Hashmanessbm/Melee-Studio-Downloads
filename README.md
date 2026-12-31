@@ -4,13 +4,15 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
+**[Browse the v10.5.1 source](source/)** · [Download Source.zip](https://raw.githubusercontent.com/Hashmanessbm/Melee-Studio-Downloads/main/source/Source.zip) · [Rebuild and verify the Windows app](source/README.md#rebuild-the-windows-app)
+
 ## Download v10.5.1 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
 [Full package with separate launchers](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Full.zip) · [All releases](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases) · [SHA-256 checksums](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/SHA256SUMS.txt)
 
-Choose **Main** above for the full set of tools in one window. No GitHub account needed. The **Patch** ZIPs are for the in-app updater only. GitHub’s **Source code** links contain this download page.
+Choose **Main** above for the full set of tools in one window. No GitHub account needed. The **Patch** ZIPs are for the in-app updater only. For the application code, use **Browse the v10.5.1 source** above. The automatic source links on older release pages contain the project page as it looked at the time.
 
 **Already using v10?** Open **Updates** → **Check now** → **Small update** → **Download**. Finish any jobs, then click **Launch Studio**. Use the new folder next time.
 
@@ -118,5 +120,7 @@ When available, **Small update** reuses your video encoder. **Full download** in
 [Search existing reports](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues?q=is%3Aissue) and add a 👍 to a matching report. You can also [report a bug](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues/new?template=bug.yml), [suggest an improvement](https://github.com/Hashmanessbm/Melee-Studio-Downloads/issues/new?template=idea.yml) or [propose a fix](CONTRIBUTING.md). Issues are public. Leave out replays, game files and private details.
 
 ## Source and notices
+
+Review [how Studio stores replays](source/desktop/replaydb.go), [how Dolphin capture works](source/desktop/dolphin.go) and [which updates Studio accepts](source/desktop/update_feed.go) directly on GitHub. The [source guide](source/) includes the steps and checksums for comparing a local build with the release.
 
 Both complete ZIPs include the matching application source, build instructions and third-party license notices under **Support Files → About**. See [component details](COMPONENTS.md) for the separate video encoder. Melee Studio is an independent tool.
