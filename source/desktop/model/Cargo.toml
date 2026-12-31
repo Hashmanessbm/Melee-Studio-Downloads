@@ -1,0 +1,20 @@
+[package]
+name = "solid_view"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+melee-dat = "=0.3.0"
+dat-parser = "=0.3.0"
+serde_json = "=1.0.157"
+
+[profile.release]
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
+codegen-units = 1
