@@ -1,0 +1,34 @@
+.dc .fq{padding:12px 15px;border-radius:12px}
+.dc .fq-on{border-color:color-mix(in srgb,var(--dc-accent) 33%,var(--dc-line));background:var(--dc-active)}
+.fq-top,.fq-switch,.fq-buttons,.fq-options,.fq-options label{display:flex;align-items:center;gap:10px}
+.fq-top{gap:16px}
+.fq-main{flex:1;min-width:0;display:grid;gap:6px;color:var(--dc-dim);font-size:12px}
+.fq-main progress{height:6px;accent-color:var(--dc-accent);width:100%}
+.fq-switch{position:relative;cursor:pointer;font-weight:680;white-space:nowrap}
+.dc .fq-switch input{position:absolute;width:35px;height:23px;opacity:0}
+.fq-switch i{width:34px;height:20px;border-radius:12px;background:#434a59;display:flex;align-items:center;padding:3px}
+.fq-switch i::after{content:"";width:14px;height:14px;border-radius:50%;background:#ebeff8;transition:transform .17s}
+.fq-switch input:checked+i{background:var(--dc-accent)}
+.fq-switch input:checked+i::after{background:#151a22;transform:translateX(14px)}
+.fq-switch input:focus-visible+i{outline:2px solid var(--cyan);outline-offset:3px}
+.fq-buttons{gap:7px}
+.fq-buttons b,.dc .dc-meta [data-fq-badge]{font:600 11px var(--dc-mono);color:var(--dc-accent)}
+.fq-buttons button[aria-pressed=true],.fq-buttons button[aria-expanded=true]{background:var(--dc-active);color:var(--dc-accent);border-color:var(--dc-accent)}
+.fq-config{display:grid;grid-template-columns:auto minmax(200px,1fr);align-items:center;column-gap:19px;row-gap:5px;padding-top:13px;margin-top:12px;border-top:1px solid var(--dc-line)}
+.fq-config p{color:var(--dc-dim);font-size:12px;line-height:1.55}
+.fq-options{grid-row:span 2;flex-wrap:wrap;gap:12px}
+.fq-options label{display:grid;gap:6px;font-size:12px}
+.dc .fq-options select{font-size:13px}
+.dc button[data-fq-edit]{background:var(--dc-accent);color:#13191b;border-color:var(--dc-accent)}
+.dc .dc-meta [data-fq-badge]:empty{display:none}
+.dc .dc-meta [data-fq-badge]{white-space:nowrap}
+.dc .dc-ready-hint{color:var(--dc-accent);font-size:12px}
+@container (max-width:820px){
+ .fq-top{flex-wrap:wrap;gap:10px;justify-content:space-between}
+ .fq-main{order:3;flex:1 0 100%}
+ .fq-config{grid-template-columns:1fr}
+ .fq-options{grid-row:auto;margin-bottom:6px}
+}
+@container (max-width:470px){.fq-buttons{flex-wrap:wrap}.dc .fq-switch{width:100%}}
+[data-fq-nav]{margin-left:auto;color:var(--accent,#bcf55c);font:600 11px var(--mono,monospace)}
+[data-fq-nav][hidden]{display:none}
