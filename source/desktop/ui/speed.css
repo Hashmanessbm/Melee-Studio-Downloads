@@ -1,0 +1,69 @@
+.speed-lab{container-type:inline-size;--mint:#71e8c2;--sp-dim:#aab6cb;min-width:0}
+.speed-lab .sp-box{background:var(--panel);border:1px solid var(--line);border-radius:16px;min-width:0}
+.sp-controls{padding:16px;margin:0 0 16px}
+.sp-controls fieldset{display:flex;align-items:end;flex-wrap:wrap;gap:10px;border:0;margin:0;padding:0;min-width:0}
+.sp-controls label{display:grid;flex:1 1 105px;min-width:0;gap:5px;color:var(--sp-dim);font-size:12px;font-weight:600}
+.sp-controls label:has(select[name=character]){flex:1.45 1 158px}
+.sp-controls label:has(select[name=scope]){flex:1.6 1 176px}
+.sp-controls label:has(input){flex:.7 1 80px}
+.sp-controls :is(select,input){min-width:0;width:100%;height:38px;font-size:13px;color:var(--text)}
+.sp-meta,.sp-metrics,.sp-actions,.sp-work header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px}
+.sp-controls progress{display:block;width:100%;height:8px;margin-top:10px}
+.sp-meta,.sp-metrics,.sp-work small,.sp-note,.speed-lab [data-sp-loading],.sp-empty p{font-size:12px;color:var(--sp-dim)}
+.sp-meta{margin-top:10px}
+.sp-note{margin:16px 3px;line-height:1.6;max-width:86ch}
+.sp-note p{margin-top:6px}
+.sp-note summary{cursor:pointer;font-weight:bold;color:var(--text)}
+.sp-empty{padding:clamp(24px,5vw,56px);text-align:center}
+.sp-empty p{margin:10px auto;max-width:60ch;font-size:14px;line-height:1.6}
+.sp-empty .row{justify-content:center}
+.sp-work{display:grid;grid-template-columns:minmax(330px,1fr) minmax(0,1.65fr);gap:16px;align-items:start}
+.sp-work header{padding:16px}
+.sp-work h2,.sp-empty h2{font-size:19px}
+.sp-ranks{overflow:hidden}
+.sp-ranks header{border-bottom:1px solid var(--line)}
+.sp-ranks header h2{font-size:16px}
+.sp-list{position:relative;max-height:clamp(395px,65vh,695px);overflow-y:auto;padding:6px;scroll-padding:6px}
+.sp-list button{display:grid;grid-template-columns:25px minmax(0,1fr) auto;align-items:center;gap:9px;width:100%;text-align:left;padding:13px 10px;border:1px solid transparent;border-radius:10px}
+.sp-list button:hover{background:#212736}
+.sp-list button[aria-pressed=true]{background:#17352f;border-color:#3e836e}
+.sp-list button[aria-pressed=true] strong,.sp-list b,.sp-rate,.sp-rate small,.sp-view .eyebrow{color:var(--mint)}
+.sp-list strong,.sp-list small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-list strong{font-size:14px;margin-bottom:3px}
+.sp-list small{font-size:11px}
+.sp-list b,.sp-order,.sp-rate,.sp-meta code{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sp-list b{text-align:right;font-size:18px;line-height:1.24}
+.sp-list b small,.sp-order{color:var(--muted);font-size:11px}
+.sp-view{padding:16px;overflow:hidden}
+.sp-view header{padding:0 0 10px;overflow-wrap:anywhere}
+.sp-view h2{margin:5px 0}
+.sp-rate{font-size:clamp(25px,4cqw,35px);font-weight:600;letter-spacing:-.04em}
+.sp-rate small{letter-spacing:0}
+.sp-metrics{border-block:1px solid var(--line);padding:10px 0;font-variant-numeric:tabular-nums}
+.sp-metrics span:first-child{color:#f3f6fd;font-weight:600}
+.sp-view .mw-screen{overflow:hidden;border-radius:9px}
+.sp-view canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:42vh;object-fit:contain}
+.sp-track{margin-top:14px;background:#10151e;border-radius:6px;padding:6px 4px 0}
+.sp-bars{height:34px;display:flex;align-items:flex-end;gap:clamp(1px,.35cqw,4px);margin:0 6px}
+.sp-bars i{flex:1;background:#37675e;border-radius:3px 3px 0 0}
+.sp-bars i.active{background:var(--mint)}
+.sp-track input{margin:1px 0;width:100%;display:block;cursor:pointer;accent-color:var(--mint)}
+.sp-actions{justify-content:flex-start;margin-top:12px;gap:8px}
+.sp-actions [data-sp-save]{margin-left:auto}
+.sp-actions [data-sp-play]{min-width:75px}
+.speed-lab [data-sp-loading]{padding:20px 0}
+@container(max-width:820px){
+ .sp-work{grid-template-columns:minmax(0,1fr)}
+ .sp-list{max-height:212px}
+ .sp-list button{padding:9px 10px}
+ .sp-view canvas{max-height:none}
+}
+@container(max-width:480px){
+ .sp-view,.sp-controls,.sp-work header{padding:12px}
+ .sp-view header{padding:0 0 10px}
+ .sp-actions button{flex-grow:1}
+ .sp-controls button{width:100%}
+ .sp-list button{gap:6px;grid-template-columns:21px minmax(0,1fr) auto}
+ .sp-list small{font-size:10px}
+ .sp-meta,.sp-metrics{font-size:11px}
+}

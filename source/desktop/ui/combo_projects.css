@@ -1,0 +1,9 @@
+[data-combo-projects]{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+[data-combo-projects] strong{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+.cp-dialog[aria-busy=true] :is(button,input){pointer-events:none;opacity:.55}
+.cp-dialog [data-project-open]{color:#c6f67f;border-color:#496433;background:#22301f}
+.cp-dialog [data-project-delete]{color:#c5cddd;background:transparent;border-color:transparent}
+.cp-dialog [data-project-delete]:hover{color:#ff978d;background:#40232a}
+.cp-source{display:flex;align-items:center;gap:12px;justify-content:space-between;padding-block:12px}
+.cp-source strong{overflow-wrap:anywhere}
+.cp-source button{flex-shrink:0}

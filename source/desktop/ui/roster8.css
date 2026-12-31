@@ -1,0 +1,16 @@
+.roster8{display:grid;gap:10px;color:var(--aw-main)}
+.roster8-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.roster8-info,.roster8 p{font-size:13px;color:var(--aw-dim);line-height:1.45}
+.roster8 p{margin:10px 0}
+.roster8 #fighter-list{border:1px solid var(--aw-border,#343842);border-radius:14px;padding:14px;background:#141820}
+.roster8-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:6px}
+.roster8-grid label{display:flex;align-items:center;gap:7px;cursor:pointer;font-size:13px;color:#cbd0dc;padding:9px 6px;border-radius:7px;background:#202531}
+.roster8-grid input{accent-color:var(--aw-lime);margin:0;width:15px;height:15px}
+.roster8-grid label:has(:checked),.roster8 button[data-roster-action][aria-pressed=true]{color:var(--aw-lime);background:#26352c}
+.roster8-grid label:hover,.roster8-grid label:focus-within{outline:1px solid var(--aw-lime)}
+.aw-shell .main8{gap:7px;border:1px solid #303643;padding:10px 13px;border-radius:12px;background:#141820}
+.aw-shell .main8 strong{color:var(--aw-dim);font-size:13px;margin-right:5px}
+.aw-shell .main8 .btn{font-size:13px;min-height:30px;padding:5px 10px;border-radius:10px}
+.aw-shell .main8 [data-pin][aria-pressed=true]{border:1px solid #668c40;color:var(--aw-lime);background:#26352c}
+.aw-shell .main8 [data-pin-clear],.aw-shell .main8 [data-pin-view]{background:transparent;color:var(--aw-dim);border-color:#3a404a}
+.aw-shell .roster8 .aw-filter{flex-wrap:wrap}

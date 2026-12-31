@@ -1,0 +1,30 @@
+.sa .practice9{padding:16px 18px}
+.sa .practice9 .sa-heading{margin:0;flex-wrap:wrap}
+.sa .practice9 .sa-heading .btn{background:#263a30;color:#c5f578;border-color:#3d593d}
+.sa .pr9-filters,.sa .pr9-footer,.sa .pr9-event,.sa .pr9-buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sa .pr9-filters{align-items:flex-end;margin-top:14px}
+.sa .pr9-filters label{max-width:100%;flex:1 1 145px}
+.sa .pr9-filters select{width:100%;max-width:100%;text-overflow:ellipsis}
+.sa .pr9-tallies,.sa .pr9-footer{font-size:12px;color:var(--s-grey,#bac5d8)}
+.sa .pr9-tallies{padding-bottom:8px;color:#c1cad9}
+.sa .pr9-event{border-top:1px solid var(--s-line,#343a48);padding:10px 0;justify-content:space-between}
+.sa .pr9-filters + .pr9-event{margin-top:12px}
+.sa .pr9-event .pr9-summary{flex:1 1 250px;overflow-wrap:anywhere}
+.sa .pr9-summary strong{font-size:14px}
+.sa .pr9-summary span{font:12px var(--mono,monospace);color:#baf378;margin-left:5px}
+.sa .pr9-summary small{margin-top:3px;display:block;color:#b7c0ce;font-size:12px;line-height:1.35}
+.sa .pr9-buttons,.sa .pr9-footer{gap:6px}
+.sa .pr9-buttons .btn,.sa .pr9-footer .btn{font-size:12px;min-height:32px;padding:6px 10px}
+.sa .pr9-buttons [aria-pressed=true]{color:#c5f578;border-color:#4c6540;background:#243529}
+.sa .pr9-buttons [data-pr-action=loop]{color:#caf679}
+.sa .pr9-footer span{margin-right:auto;color:#b6c0cc}
+.sa .practice9 .sa-note{margin:10px 0 0;font-size:12px}
+.aw-shell .close9{font-size:12px;line-height:1.5;color:var(--aw-main);margin:4px 0 10px;padding:9px 10px;background:rgba(144,160,194,.08);border-radius:10px}
+.aw-shell .close9 div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}
+.aw-shell .close9 small{font-size:11px;color:var(--aw-dim)}
+.aw-shell .close9 button{padding:5px 8px;font-size:12px;min-height:30px;color:var(--aw-lime)}
+.aw-shell [data-badge-reel]{font-size:13px;margin-left:auto;min-height:38px}
+@media (max-width:640px){
+ .sa .pr9-buttons button{flex:1 1 116px}
+ .sa .pr9-buttons{width:100%}
+}

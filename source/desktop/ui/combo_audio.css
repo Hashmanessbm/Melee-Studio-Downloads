@@ -1,0 +1,8 @@
+.ed-root .combo-audio .ed-block{grid-template-columns:minmax(0,1fr)}
+.ed-root .combo-audio .ed-field{min-width:0}
+.ed-root .combo-level{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px}
+.ed-root .combo-audio .combo-place{align-items:end}
+.ed-root .combo-wave canvas{display:block;background:#101620;width:100%;height:43px;cursor:ew-resize;touch-action:none;border-radius:5px}
+.ed-root .combo-wave p{margin-top:3px;font-size:11px}
+.ed-root .combo-audio-warning{color:#ffcf82}
+.ed-root .combo-audio .combo-place button{flex:0 0 auto}

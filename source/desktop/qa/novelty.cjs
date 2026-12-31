@@ -1,0 +1,70 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict')
+const raw=fs.readFileSync(process.argv[2]||'app.html','utf8')
+const src=raw.split('<script id="desktop-combos">')[1].split('</script>')[0].replace('mount,highlights,selectHighlights','mount,highlights,defaultFilters,serialize,personalRecords,selectHighlights').replace('badge,pick,useRules','badge,pick,prepare,useRules')
+const window={addEventListener(){}}
+vm.runInNewContext(src,{window,Date})
+const {highlights,selectHighlights,defaultFilters,parseRules,serialize,personalRecords}=window.DesktopClips
+const {prepare,pick}=window.FinderQueue
+const c=(i,moves,killed=false,damage=22,startPercent=11,frames=150)=>({startFrame:i*800+250,endFrame:i*800+250+frames,moves,damage,startPercent,killed})
+const api={accountGroups:[]}
+const roster=JSON.parse(raw.match(/const chars=(\[.*?\]);/)[1].replaceAll("'",'"'))
+const sample=(i,me,combos)=>({id:i.toString(16).padStart(64,'0'),name:'game'+i,date:'2026-01-18T12:35:22.000Z',duration:600,stage:'Dream Land',me:{character:me,port:1,combos},opp:{character:'Falco',tag:'Beta',code:'ALT#2'}})
+const rare=['Down Tilt','Up Tilt','Down Smash','Up Tilt']
+const common=['Up Throw','Up Air','Back Air']
+const unusual=sample(100,'Fox',[c(0,common),c(1,common),c(2,rare),c(3,['Up Tilt','Unknown','Up Air','Up Tilt'])])
+const other=sample(200,'Marth',Array.from({length:10},(_,i)=>c(i,rare)))
+const all=highlights([unusual,other])
+const select=(h,r)=>selectHighlights(h,parseRules(serialize({...defaultFilters(),...r})),api)
+assert.equal(all[2].uses,1)
+assert.equal(all[2].comparable,4)
+assert(all[2].unique)
+assert(!all[0].rare)
+assert(!all.at(-1).rare)
+assert.equal(select(all,{creativity:'unique'}).length,1)
+assert(!all[3].pair.includes('Unknown'))
+const bad=serialize({...defaultFilters(),creativity:'bad'})
+assert.equal(parseRules(bad),null)
+const {creativity,...old}=defaultFilters()
+assert.equal(parseRules(JSON.stringify(old)).creativity,'')
+const baseline=sample(7,'Roy',Array.from({length:20},(_,i)=>c(i,i<2?rare:common)))
+assert.equal(select(highlights([baseline]),{creativity:'rare'}).length,2)
+assert.equal(select(highlights([baseline]),{creativity:'unique'}).length,0)
+baseline.me.combos.pop()
+assert.equal(select(highlights([baseline]),{creativity:'rare'}).length,0)
+const games=roster.map((name,i)=>sample(i,name,[
+ c(0,rare,false,40),c(1,common,false,39),c(2,['Jab 1','Up Air'],false,25,75),c(3,['Up Tilt','Up Air'],false,23,98),
+ c(4,common,true,85,0,80),c(5,['Up Air','Back Air','Up Air','Back Air','Down Air','Up Smash'],true,101,0,200),
+ c(6,['Up Air','Up Air','Up Air'],false,30,0,90)
+]))
+const items=highlights(games)
+for(const mine of roster){
+ const rows=select(items,{type:'almost',mine})
+ assert.equal(rows.length,2)
+ assert.equal(rows[0].damage,40)
+ assert.equal(rows[1].damage,25)
+ const creative=select(items,{creativity:'rare',mine})
+ assert.equal(creative.length,2,mine)
+ assert.equal(creative[0].damage,101)
+ assert.equal(creative[0].uses,1)
+ assert.equal(creative[0].comparable,6)
+ assert.equal(select(items,{creativity:'mix',mine}).length,1)
+ const records=personalRecords(items,mine)
+ assert.equal(records.length,5);assert(records.every(r=>r.best.game.me.character===mine))
+ assert.equal(records[0].best.damage,101)
+ assert.equal(records[2].best.hitSpan,200)
+ assert.equal(records[3].best.kinds,4)
+ assert.equal(records[4].best.hitSpan,80)
+ const picks=select(items,{creativity:'rare',mine,type:'almost',sort:'creative'})
+ assert.equal(picks.length,1)
+ assert.equal(pick(picks,5,0,true)[0].game.me.character,mine)
+}
+const one=items[0]
+const list=[one,{...one,key:'overlap'},{...one,key:'sample',game:{...one.game,demo:true}},{...one,key:'long',end:one.start+1800},{...one,key:'nearfull',start:-123,last:one.end+10},{...one,key:'unsupported',game:{...one.game,id:'bad'}}]
+const checks=prepare(list,5,0,true,true)
+assert.equal(checks.out.length,1)
+assert.match(checks.skipped.get('overlap'),/Overlapping/)
+assert.match(checks.skipped.get('sample'),/Sample/)
+assert.match(checks.skipped.get('long'),/30 seconds/)
+assert.match(checks.skipped.get('nearfull'),/whole match/)
+assert.match(checks.skipped.get('unsupported'),/Unsupported/)
+console.log('PASS 26 fighter rarity, Almost greatness thresholds, personal records, legacy rule migration, queue guards')

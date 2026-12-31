@@ -1,0 +1,58 @@
+Third-party notices
+
+The supplied tools/ffmpeg.exe is the unmodified standalone Windows x64
+FFmpeg 9.0.2 essentials build from www.gyan.dev, distributed with the
+imageio-ffmpeg 0.8.2 Windows wheel. Melee Studio invokes it as a separate
+program. The included build enables GPL and version 3. Its license text
+is included with these notices. You can use a compatible replacement
+that includes libx264, the AAC encoder and the AVI and WAV demuxers.
+
+FFmpeg sources and release archive
+https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+https://github.com/FFmpeg/FFmpeg/tree/n9.0.2
+https://www.gyan.dev/ffmpeg/builds/
+https://github.com/GyanD/codexffmpeg/releases
+https://pypi.org/project/imageio-ffmpeg/0.8.2/
+https://github.com/imageio/imageio-ffmpeg
+
+Full FFmpeg build flags follow below. The imageio and Go notices are
+included separately. The embedded browser UI contains the font licenses,
+mp4-muxer and audio encoder notices and source references in app.html.
+The source archive includes that UI, the browser base and build inputs.
+
+No Slippi Launcher, Dolphin emulator, Melee disc image, game files or
+replays are distributed. The program is an independent local utility.
+Playback protocol reference
+https://github.com/project-slippi/slippi-wiki/blob/master/COMM_SPEC.md
+https://github.com/project-slippi/Ishiiruka-Playback/releases/tag/v3.7.0
+
+--enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+
+Replay fields and stage measurements were checked against the public
+Slippi format specification, libmelee stage measurements and replay data.
+The training figures and backgrounds are original vector illustrations.
+https://github.com/project-slippi/slippi-wiki/blob/master/SPEC.md
+https://github.com/altf4/libmelee/blob/master/melee/stages.py
+https://github.com/project-slippi/slippi-js
+
+Single-color model viewer
+
+The Solid viewer uses melee-dat 0.3.0 and dat-parser 0.3.0 from
+Saavylab LLC (GPL-3.0-or-later), with the HSD and GX libraries and other
+dependencies listed in desktop/model/Cargo.lock. Source, dependencies
+and notices are included with the application in About/Source.zip.
+The model viewer and its integration are provided under GNU GPL v3 or
+later, without warranty. See About/GPL-3.txt. Component licenses apply.
+Public file names, sizes and fingerprints come from the reference and
+vanilla file catalogs in melee-dat. No model or animation is included.
+https://crates.io/crates/melee-dat/0.3.0
+https://crates.io/crates/dat-parser/0.3.0
+https://github.com/texturesgg/texturesgg
+
+Stage geometry references
+
+https://github.com/blasphemetheus/libmelee_ex
+https://github.com/blasphemetheus/exphil
+https://github.com/costasford/slippi-doubles-stats
+https://github.com/nachoverdon/SlippiWarmupMod
+https://ikneedata.com/calculator.html

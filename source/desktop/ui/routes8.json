@@ -1,0 +1,236 @@
+{
+  "Captain Falcon": [
+    ["Knee Delivery", ["Down Throw", "Forward Air"], false],
+    ["Stomp to Knee", ["Down Air", "Forward Air"], false],
+    ["Raptor Launch", ["Side Special", "Up Air", "Forward Air"], true],
+    ["Launch Pad", ["Neutral Air", "Up Air"], false],
+    ["Runway Clear", ["Up Air", "Forward Air"], true],
+    ["Track Day", ["Neutral Air", "Down Throw", "Up Air"], false],
+    ["Photo Finish", ["Down Air", "Up Air", "Forward Air"], true]
+  ],
+  "Donkey Kong": [
+    ["Jungle Gym", ["Back Air", "Up Tilt"], false],
+    ["Barrel Bounce", ["Down Air", "Up Air"], false],
+    ["Giant Finish", ["Down Air", "Neutral Special"], true],
+    ["Sky Freight", ["Down Air", "Up Tilt"], false],
+    ["Kong Airlines", ["Up Air", "Back Air"], true],
+    ["Tree Climber", ["Back Air", "Up Tilt", "Up Air"], false],
+    ["Coconut Crunch", ["Back Air", "Down Air", "Neutral Special"], true]
+  ],
+  "Fox": [
+    ["Drill Shine", ["Down Air", "Down Special"], false],
+    ["Launch Sequence", ["Up Throw", "Up Air"], false],
+    ["Waves of Light", ["Neutral Air", "Down Special", "Up Smash"], true],
+    ["Jump Shine", ["Neutral Air", "Down Special"], false],
+    ["Mirror Finish", ["Down Special", "Up Smash"], true],
+    ["Running Start", ["Dash Attack", "Up Tilt", "Up Air"], false],
+    ["Light Speed", ["Down Air", "Down Special", "Up Smash"], true]
+  ],
+  "Mr. Game & Watch": [
+    ["Open Parachute", ["Up Throw", "Neutral Air"], false],
+    ["Manhole Cover", ["Down Tilt", "Neutral Air"], false],
+    ["Emergency Landing", ["Down Throw", "Neutral Air"], true],
+    ["Flatland", ["Up Tilt", "Neutral Air"], false],
+    ["Paper Plane", ["Up Throw", "Forward Air"], true],
+    ["Clockwork", ["Up Throw", "Up Tilt", "Neutral Air"], false],
+    ["Final Frame", ["Down Tilt", "Up Throw", "Neutral Air"], true]
+  ],
+  "Kirby": [
+    ["Pink Ladder", ["Up Tilt", "Back Air"], false],
+    ["Falling Star", ["Down Air", "Up Tilt"], false],
+    ["Star Sweep", ["Down Throw", "Down Smash"], true],
+    ["Cotton Candy", ["Down Air", "Neutral Air"], false],
+    ["Star Kick", ["Down Air", "Down Smash"], true],
+    ["Cloud Nine", ["Down Air", "Up Tilt", "Up Air"], false],
+    ["Shooting Star", ["Down Air", "Up Tilt", "Back Air"], true]
+  ],
+  "Bowser": [
+    ["Claw Marks", ["Jab 1", "Jab 2"], false],
+    ["Shell Game", ["Up Throw", "Up Tilt"], false],
+    ["Royal Swipe", ["Up Tilt", "Forward Air"], true],
+    ["Shell Shock", ["Up Throw", "Forward Air"], false],
+    ["Castle Guard", ["Up Tilt", "Back Air"], true],
+    ["Koopa Chase", ["Pummel", "Up Throw", "Up Tilt"], false],
+    ["Final Castle", ["Up Throw", "Up Tilt", "Forward Air"], true]
+  ],
+  "Link": [
+    ["Hero’s Ascent", ["Up Throw", "Up Smash"], false],
+    ["Hylian Juggle", ["Down Throw", "Up Tilt", "Up Air"], false],
+    ["Spin Cycle", ["Down Throw", "Up Special"], true],
+    ["Sword Flight", ["Up Tilt", "Up Air"], false],
+    ["Blade Runner", ["Down Throw", "Up Air"], true],
+    ["Temple Run", ["Neutral Air", "Down Throw", "Up Tilt"], false],
+    ["Skyward Strike", ["Up Throw", "Up Tilt", "Up Air"], true]
+  ],
+  "Luigi": [
+    ["Breakdance", ["Down Smash", "Neutral Air"], false],
+    ["Green Spring", ["Up Throw", "Up Tilt", "Neutral Air"], false],
+    ["Point Blank", ["Jab 1", "Up Special"], true],
+    ["Green Machine", ["Down Throw", "Neutral Air"], false],
+    ["High Roller", ["Neutral Air", "Back Air"], true],
+    ["Air Brake", ["Down Throw", "Up Air", "Neutral Air"], false],
+    ["Green Comet", ["Down Throw", "Up Air", "Back Air"], true]
+  ],
+  "Mario": [
+    ["Coin Collector", ["Up Air", "Back Air"], false],
+    ["Pipe Climb", ["Up Tilt", "Up Air", "Up Special"], false],
+    ["Hammer Time", ["Up Air", "Forward Air"], true],
+    ["Plumber’s Route", ["Up Throw", "Up Tilt"], false],
+    ["Red Cap", ["Jab 1", "Down Smash"], true],
+    ["Mushroom Hop", ["Up Throw", "Up Tilt", "Up Air"], false],
+    ["Castle Dive", ["Down Throw", "Up Air", "Forward Air"], true]
+  ],
+  "Marth": [
+    ["Dancing Steel", ["Forward Air", "Up Air"], false],
+    ["Royal Juggle", ["Up Throw", "Up Tilt", "Up Air"], false],
+    ["The Ken Combo", ["Forward Air", "Down Air"], true],
+    ["Sword Dance", ["Forward Air", "Up Tilt"], false],
+    ["Crowned Edge", ["Up Air", "Forward Smash"], true],
+    ["Blade Waltz", ["Up Throw", "Up Air", "Forward Air"], false],
+    ["Royal Descent", ["Up Air", "Forward Air", "Down Air"], true]
+  ],
+  "Mewtwo": [
+    ["Tail Sweep", ["Down Tilt", "Up Air"], false],
+    ["Psychic Lift", ["Down Tilt", "Up Tilt", "Up Air"], false],
+    ["Shadow Claw", ["Down Throw", "Forward Air"], true],
+    ["Telekinesis", ["Down Tilt", "Forward Air"], false],
+    ["Shadow Strike", ["Up Tilt", "Forward Air"], true],
+    ["Tail Whip", ["Neutral Air", "Down Tilt", "Up Air"], false],
+    ["Mind Over Matter", ["Down Tilt", "Up Air", "Forward Air"], true]
+  ],
+  "Ness": [
+    ["Onett Juggle", ["Up Tilt", "Up Air"], false],
+    ["PSI Rush", ["Forward Air", "Neutral Air"], false],
+    ["Backyard Kick", ["Forward Air", "Back Air"], true],
+    ["PSI Pop", ["Down Throw", "Forward Air"], false],
+    ["Head Games", ["Forward Air", "Up Air"], true],
+    ["Onett Express", ["Forward Air", "Up Tilt", "Up Air"], false],
+    ["Backyard Blast", ["Up Tilt", "Up Air", "Back Air"], true]
+  ],
+  "Peach": [
+    ["Stiletto Spin", ["Down Air", "Neutral Air"], false],
+    ["Royal Lift", ["Dash Attack", "Up Air"], false],
+    ["Crown Jewel", ["Down Air", "Forward Air"], true],
+    ["Garden Party", ["Dash Attack", "Neutral Air"], false],
+    ["Royal Flush", ["Neutral Air", "Down Smash"], true],
+    ["Peach Parade", ["Down Air", "Dash Attack", "Up Air"], false],
+    ["Crown Rush", ["Dash Attack", "Up Air", "Forward Air"], true]
+  ],
+  "Pikachu": [
+    ["Tail Flick", ["Up Air", "Neutral Air"], false],
+    ["Thunderhead", ["Up Air", "Down Special"], false],
+    ["Electric Finish", ["Up Throw", "Up Smash"], true],
+    ["Lightning Loop", ["Up Throw", "Up Air"], false],
+    ["Sky Spark", ["Up Smash", "Down Special"], true],
+    ["Tail Spin", ["Up Throw", "Up Air", "Neutral Air"], false],
+    ["Thunder Storm", ["Up Throw", "Up Air", "Down Special"], true]
+  ],
+  "Ice Climbers": [
+    ["Avalanche", ["Down Throw", "Up Smash"], false],
+    ["Glacier Lift", ["Down Throw", "Up Air"], false],
+    ["Ice Hammer", ["Down Throw", "Forward Smash"], true],
+    ["Mountain Pass", ["Dash Attack", "Up Air"], false],
+    ["Twin Peaks", ["Down Throw", "Down Smash"], true],
+    ["Blizzard Trail", ["Pummel", "Down Throw", "Up Air"], false],
+    ["Summit Swing", ["Pummel", "Down Throw", "Forward Smash"], true]
+  ],
+  "Jigglypuff": [
+    ["Air Patrol", ["Back Air", "Forward Air"], false],
+    ["Lights Out", ["Up Throw", "Down Special"], false],
+    ["Goodnight Kiss", ["Up Air", "Down Special"], true],
+    ["Balloon Lift", ["Up Air", "Back Air"], false],
+    ["Sweet Dreams", ["Up Tilt", "Down Special"], true],
+    ["Pink Drift", ["Forward Air", "Up Air", "Back Air"], false],
+    ["Dream Sequence", ["Down Air", "Up Throw", "Down Special"], true]
+  ],
+  "Samus": [
+    ["Shoulder Check", ["Dash Attack", "Neutral Air"], false],
+    ["Armor Break", ["Down Throw", "Dash Attack", "Neutral Air"], false],
+    ["Heel Drop", ["Up Tilt", "Forward Smash"], true],
+    ["Deep Space", ["Down Throw", "Up Tilt"], false],
+    ["Power Suit", ["Up Tilt", "Neutral Air"], true],
+    ["Space Jump", ["Down Throw", "Up Tilt", "Up Air"], false],
+    ["Bounty Collected", ["Down Throw", "Up Tilt", "Forward Smash"], true]
+  ],
+  "Yoshi": [
+    ["Dino Lift", ["Forward Tilt", "Up Air"], false],
+    ["Shell Shuffle", ["Forward Air", "Up Tilt"], false],
+    ["Over the Rainbow", ["Forward Tilt", "Forward Air"], true],
+    ["High Jump", ["Forward Air", "Neutral Air"], false],
+    ["Dino Stampede", ["Forward Air", "Down Smash"], true],
+    ["Island Hopping", ["Forward Tilt", "Up Tilt", "Up Air"], false],
+    ["Rainbow Road", ["Forward Air", "Up Tilt", "Up Air"], true]
+  ],
+  "Zelda": [
+    ["Low Magic", ["Down Tilt", "Down Smash"], false],
+    ["Royal Pursuit", ["Down Throw", "Dash Attack"], false],
+    ["Lightning Kick", ["Up Throw", "Back Air"], true],
+    ["Crown Lift", ["Down Tilt", "Dash Attack"], false],
+    ["Flash Step", ["Down Throw", "Back Air"], true],
+    ["Triforce Twist", ["Pummel", "Down Throw", "Dash Attack"], false],
+    ["Royal Thunder", ["Down Throw", "Dash Attack", "Forward Air"], true]
+  ],
+  "Sheik": [
+    ["Quick Lift", ["Down Throw", "Forward Tilt"], false],
+    ["Running Slice", ["Dash Attack", "Forward Air"], false],
+    ["Ninja Finisher", ["Down Throw", "Forward Tilt", "Forward Air"], true],
+    ["Chain Reaction", ["Down Throw", "Dash Attack"], false],
+    ["Silent Strike", ["Forward Tilt", "Forward Air"], true],
+    ["Shadow Step", ["Down Throw", "Dash Attack", "Up Air"], false],
+    ["Last Shadow", ["Dash Attack", "Forward Tilt", "Forward Air"], true]
+  ],
+  "Falco": [
+    ["Feather Flash", ["Neutral Air", "Down Special"], false],
+    ["Bird of Prey", ["Down Air", "Down Special", "Back Air"], false],
+    ["Pillar Drop", ["Down Air", "Down Special", "Down Air"], true],
+    ["Blue Pillar", ["Down Air", "Down Special"], false],
+    ["Bird Strike", ["Down Special", "Back Air"], true],
+    ["Pillar Climb", ["Down Special", "Down Air", "Down Special"], false],
+    ["Flight Risk", ["Down Special", "Up Tilt", "Back Air"], true]
+  ],
+  "Young Link": [
+    ["Forest Chase", ["Down Throw", "Up Tilt"], false],
+    ["Moonlit Blade", ["Down Tilt", "Up Tilt"], false],
+    ["Downward Thrust", ["Up Throw", "Down Air"], true],
+    ["Kokiri Lift", ["Up Throw", "Neutral Air"], false],
+    ["Forest Fire", ["Up Throw", "Up Air"], true],
+    ["Lost Woods", ["Down Tilt", "Up Tilt", "Up Air"], false],
+    ["Forest Temple", ["Down Throw", "Up Tilt", "Down Air"], true]
+  ],
+  "Dr. Mario": [
+    ["Quick Checkup", ["Jab 1", "Down Smash"], false],
+    ["Second Opinion", ["Down Throw", "Up Air", "Forward Air"], false],
+    ["Doctor’s Orders", ["Up Throw", "Forward Air"], true],
+    ["Lab Work", ["Down Throw", "Up Air"], false],
+    ["Strong Medicine", ["Down Throw", "Forward Air"], true],
+    ["Vital Signs", ["Up Throw", "Up Air", "Back Air"], false],
+    ["Final Dose", ["Up Tilt", "Up Air", "Forward Air"], true]
+  ],
+  "Roy": [
+    ["Ember", ["Down Tilt", "Forward Air"], false],
+    ["Rising Flame", ["Up Throw", "Forward Smash"], false],
+    ["Blazing Blade", ["Down Tilt", "Forward Smash"], true],
+    ["Sword Tutor", ["Up Air", "Forward Air"], false],
+    ["Flame Edge", ["Forward Air", "Forward Smash"], true],
+    ["Blade Weave", ["Down Tilt", "Forward Air", "Up Tilt"], false],
+    ["End of the Line", ["Down Tilt", "Forward Air", "Forward Smash"], true]
+  ],
+  "Pichu": [
+    ["Static Lift", ["Up Tilt", "Neutral Air"], false],
+    ["Tiny Tornado", ["Neutral Air", "Up Air"], false],
+    ["Pocket Rocket", ["Neutral Air", "Up Smash"], true],
+    ["Static Charge", ["Up Air", "Neutral Air"], false],
+    ["Little Spark", ["Up Throw", "Up Smash"], true],
+    ["Battery Pack", ["Up Tilt", "Up Air", "Neutral Air"], false],
+    ["Power Surge", ["Up Throw", "Up Air", "Neutral Air"], true]
+  ],
+  "Ganondorf": [
+    ["Dark Ascent", ["Down Throw", "Back Air"], false],
+    ["Iron Boots", ["Down Air", "Back Air"], false],
+    ["King of Thieves", ["Down Tilt", "Forward Air"], true],
+    ["Dark Rider", ["Down Air", "Up Air"], false],
+    ["Warlock Stomp", ["Down Air", "Forward Air"], true],
+    ["Gerudo Valley", ["Down Throw", "Up Air", "Back Air"], false],
+    ["Dark Reign", ["Down Air", "Up Air", "Back Air"], true]
+  ]
+}
