@@ -4,7 +4,7 @@
 
 Review Slippi replays, see your inputs frame by frame, and turn your best plays into highlight movies. Runs on Windows x64.
 
-## Download v10.5.0 for Windows
+## Download v10.5.1 for Windows
 
 **[Download Melee Studio (Main)](https://github.com/Hashmanessbm/Melee-Studio-Downloads/releases/latest/download/Melee_Studio_Main.zip)** · All 15 tools in one app
 
@@ -15,6 +15,8 @@ Choose **Main** above for the full set of tools in one window. No GitHub account
 **Already using v10?** Open **Updates** → **Check now** → **Small update** → **Download**. Finish any jobs, then click **Launch Studio**. Use the new folder next time.
 
 **Upgrading from v9 or earlier?** Download the app once using one of the links above. Finish active jobs, then extract to a new folder. Use the same Windows account to keep your library.
+
+**Ghost Inputs in v10.5.1** brings Combo Finder gameplay, inputs and audio into closer sync in previews and MP4s. To fix an older combo linked to a replay, choose **View → Dolphin · resync combo** and export again. The original stays intact. **Background opacity** changes the panel behind the inputs and keeps the controls visible.
 
 ## Start in three steps
 
@@ -93,7 +95,7 @@ Combo Studio replaces Montage Factory. In the Full download, the separate launch
 | Review my season or build a highlight movie | **Melee Wrapped** |
 | Practice missed techs or L-cancels | **Melee DNA** |
 
-**Ghost Inputs** starts with **Input display**. Choose **Buttons** to show only the inputs you’re pressing. Turn on **Keep both sticks visible** if you want them displayed at rest. To keep the video at its original size without a background behind the inputs, use **Overlay inputs on gameplay** with **HUD Only**.
+**Ghost Inputs** starts with **Input display**. Choose **Buttons** to show only the inputs you’re pressing. Turn on **Keep both sticks visible** if you want them displayed at rest. To keep the video at its original size without a background behind the inputs, turn on **Overlay inputs on gameplay** and set **Background opacity** to 0%.
 
 **HUD Only** is the default. **Show art** starts off and stays off as you change themes. Turn it on under the preview for scene palettes. To use an applied design in Ghost Inputs, set **Theme** to **Theme Studio**. To include its artwork, set **Pixel art** to **Theme default**.
 
