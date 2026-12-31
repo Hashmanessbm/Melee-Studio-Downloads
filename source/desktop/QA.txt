@@ -1,0 +1,269 @@
+Melee Studio 10.5.1  /  Windows playback checks
+
+Use a fresh local profile and a test collection. Use only your own sources.
+Do not clear the library for these checks if it contains personal data.
+
+1. Launch Melee Clipper, then Ghost Inputs in a second window. Import a
+   real singles .slp into Clipper. Replay library should show the size
+   and a checked Remember replays on this PC box. Refresh library in
+   Ghost Inputs. The same match should appear there.
+
+2. Select Dots for a test without an emulator. Set first frame 60 and
+   last frame 89. Start Play a few frames before 60. Confirm playback
+   stops on frame 89. Press Play again and confirm it advances beyond
+   frame 89. Preview clip should start at 60 and play through 89.
+   Repeat after dragging the green end handle on a video.
+
+3. Type a name containing I and O. Check that typing leaves both handles
+   alone. Add clip. Open Shared clips in the other program and open it.
+   Confirm the same player, stage, camera and cut. Export twice with the
+   same name. Two unique MP4s should be saved without any more prompts.
+   At 1x speed without effects, both files should have 30 frames at 60 fps.
+
+4. Clear the name, make a second cut and click Export MP4. Check its
+   automatic name and the new record in Shared clips. Rename a record.
+   Export all MP4s. Check one file per cut. Close both apps, then open
+   Combo Studio and select both cuts. Export one named sequence.
+   Check that the individual shared records retain their names.
+
+5. Use an MP4 containing game sound. Check a clean profile starts at 5%.
+   Check mute, unmute and several low slider levels. Export a single cut
+   twice with different preview volumes. The export audio mix should be
+   identical. Check that an added replay offset survives reopening.
+
+6. Use a disposable profile to test turning off Remember replays and
+   restarting. Confirm the replay library is empty, existing shared clips
+   still open and originals remain untouched. Re-enable retention and
+   import a duplicate file. Check only one stored copy of the same data.
+
+7. For actual Dolphin recording on Windows, supply your own compatible
+   game and Slippi Playback. Run Test capture. Confirm the resulting
+   picture and sound, then open a match and check program-to-program
+   playback, ports, camera, timing and audio after restart.
+
+8. Use Performance to select Classic (v4). Restart in another program.
+   Verify the selected mode persists, no test runs and a new full match
+   opens. Export a short cut. Switch to Balanced and choose Test encoders.
+   Reopen the recording in the same editor and verify that the cached
+   match still works. Compare the exported frame and audio counts.
+
+9. In Performance mode on a capable machine, make two short selections
+   from one recording and use Export all MP4s. Verify the names, frames
+   and audio of each file against sequential exports. Repeat under low
+   memory and check the Performance panel shows one export at a time.
+
+10. Verify an unavailable encoder is skipped. Test cancellation during
+    preparation and export. Shared clips, saved matches and previously
+    completed files must remain intact.
+
+11. Verify Auto-render is off in a fresh account. Import two eligible
+    singles replays in Combo finder, select your player, switch on the
+    queue and then change tools. Check progress in the sidebar, open
+    Shared clips and confirm both recordings appear. No full recording
+    should appear in Sources. Check exact handles, sound and input sync.
+
+12. In Ready, preview a saved pick, then use Edit ready clip. Extend
+    the start or end by 30 frames. Update clip, reopen it in a second
+    program and verify the trim. Export the range and confirm playback
+    did not start a second time. Delete one pick in your disposable
+    library and confirm it stays removed after restart. Disable the
+    option during another capture and check no partial cut was saved.
+
+13. Add two accounts with some different opponents and a match against
+    each other. Link the accounts and verify the group counts that
+    replay once. Switch to each single account. Confirm saved cuts use
+    the correct port. A different code with the same name stays separate.
+
+14. Restart Wrapped and verify the group, all-year totals and single-year
+    totals. In Shared clips check the group and All clips. In Rival Tracker
+    choose a single player and test a group of their opponents.
+
+15. Open Achievement Arcade in both editions. Check for 45 Base badges
+    and 15 under Base > Master. Verify a known unlock and its exact replay event.
+    Export an unlocked Master card, then compare it with the original.
+
+16. Start a replay sync, switch to a different tool and check that the
+    current page stays selected while its counts update. Repeat with
+    folder scanning and Refresh library. Try cancel and a fresh import.
+
+17. Start full-match preparation, switch tools, then use Activity to
+    open the result. Only one Dolphin command should launch. Cancel a
+    second attempt from another screen. Confirm that returning to the
+    match waits for Try again.
+
+18. Export a trim and navigate to Wrapped. Check the file name, frame
+    count, input perspective and audio against a foreground export.
+    Repeat with a batch, a finder recording and a report. Finish the
+    test with queued cancellation and a deliberately unwritable folder.
+
+
+19. Add Falcon and Fox to Main list. Verify 66 total, including 20
+    Master badges. Base stays at 45. Select only Fox in Fighter combos
+    and check for eight. Main should have 53. Reopen and verify both. Remove
+    the additions, then confirm all earned badges are still available.
+
+20. Try an ordered move filter with and without gaps. Save for
+    auto-render, restore Style, and check the queue after a restart.
+
+21. Check Input display, Buttons, controllers and art levels. Export samples
+    of all five formats. Check the first and last frames at 60 fps.
+
+
+Cross-tool regression checks
+
+Use a clean test profile. Open Studio and standalone Achievement Arcade.
+Import a match and pin a fighter. Bring the other window forward and
+check both the match count and the main list without a manual refresh.
+Check that Base still has 45 badges. Remove and restore a test clip.
+
+Open a long punish from Wrapped in Ghost Inputs. Verify the range
+includes both endpoints with available padding. Check events against the
+replay. Pair two hits with a video at different offsets and verify that
+the second measurement reports the difference without changing sync.
+
+Export two clips at 1x and 0.5x in both formats. Verify the frame counts
+and aspect ratios with ffprobe. Add a fade by hand in Combo Studio.
+Scrub into the fade and compare the same frame from the export. Check
+that phone guides never export.
+
+Use Queue preview with auto-render off. Check skipped items and pin one.
+Use a small storage limit in the test profile. Check that waiting items
+resume when the limit is raised. Verify that a manual capture still works.
+
+Compare two attempts. Check their first hit alignment and input source.
+Check a linked rival against the last ten filtered games. Save and review
+a practice item. Save a season selection to Shared clips, open the movie
+in Combo Studio and verify the order, names and first and last frames.
+
+Open Combo Studio from the sidebar and Quick guide. Press Ctrl + K and
+search for "Montage Factory" or "combo video". Confirm that both open
+Combo Studio. In Full, launch Standalone Apps\Montage Factory.exe and
+check that the window title, Shared clips and Quick guide all use Combo
+Studio. Other standalone tools should list it only when included.
+
+ACHIEVEMENT HISTORY AND INPUT OVERLAYS
+
+In Studio and standalone Achievement Arcade, click a title, icon and
+description on each of the first three earned cards. Each should toggle
+its own list. Try Enter on the count and Escape to close. Check that
+locked badges stay closed and that View replay, Save PNG and Export MP4
+still work independently. Test the Base and Fighter combos tabs too.
+
+On a match-ending event, press Play in Ghost Inputs. Check that it
+plays the lead-in to the event. From View replay, open Ghost Inputs
+and compare the exact frame. Load another saved clip and check that
+the previous Jump to moment button disappears.
+
+Open a repeat achievement in Studio and standalone Achievement Arcade.
+Check its total, search by rival, page through all clips and open two
+different moments. Verify player, matchup, date and clip bounds. Use
+Back to achievements. Confirm the search, page and focus are restored.
+Reimporting the same replay should leave the count unchanged.
+
+In Ghost Inputs, pair a replay and a 4:3 video. Turn on Overlay inputs
+on gameplay. Check the original dimensions, corners, controls, scale
+and opacity in preview and the MP4. Try dual export and turn it back
+off. Check that the original size returns. Turn the overlay off and
+verify the separate input panel still works.
+
+Use a fresh profile. Check Input display is first and selected. Choose
+Buttons in the second position. Confirm Current inputs only is first,
+the stick pair starts off, and controls disappear on release. Reload
+after changing both settings. Confirm a saved clip keeps its layout.
+With the overlay enabled, try HUD Only and an illustrated theme in the
+bottom-right corner. Check the same frame in preview and a saved MP4
+with Background opacity at 0%, 50% and 100%. Only the panel should
+fade. Buttons, sticks, labels and trails keep their normal contrast.
+Reopen a saved clip at 0% and verify the background stays clear.
+In Current inputs only, release all inputs and check for leftover color.
+
+INPUT SPEED
+
+Search 1, 5 and 60 seconds in Speed Lab. Check All moments, Outside
+my combos, custom windows, minimum IPM and linked players. Confirm
+the green handles in Ghost Inputs match the selected frames, return
+to Speed Lab, save a clip, and reopen it. Verify the scan continues
+when switching tools. Stop a long search and check partial results.
+Try Highest IPM and Lowest IPM in Combo finder with both range limits.
+Single-frame events should be excluded only when IPM is requested.
+
+PLAIN REPLAY VIEW
+
+Load a real replay with a local US 1.02 ISO configured and Dolphin
+unconfigured. Check that Silhouettes is first and selected. Choose a
+second clip from the same game. Verify no new capture job or repeat
+fighter data request. Turn on a scene theme and check the stage in
+preview and MP4. Check both cameras. Switch to Dots and check both
+solid circles. Remove the ISO path in an isolated profile. Verify
+Dots opens by default, including older cuts saved with Models.
+Verify a linked video and a ready clip still show the recorded stage.
+
+Step through dashes, rolls, techs, turnarounds and ledge climbs. Use
+Fixed camera. Compare Silhouettes with Dots at the start, middle and
+end of the move. The animation may lean or extend around the recorded
+position. It must never add a second copy of the movement or snap back
+at the end. Compare against the same frames in Dolphin when available.
+
+Revisit a hitlag frame from both directions and switch between players.
+Check a mirror match, an Ice Climbers partner and a Zelda transformation.
+Resume playback in mid-clip and confirm it never steps back. Check a
+trimmed clip at desktop and portrait sizes and switch cameras while paused.
+Run node qa/motion540.cjs app.html and node qa/silhouette_motion540.cjs
+app.html after rebuilding. These use synthetic data and need no disc.
+
+Combo Finder to Ghost Inputs
+
+Open an unprepared combo with a few seconds of gameplay on each side.
+Choose Load combo gameplay. Check the trim handles, first hit, audio
+and input alignment. The source includes up to 120 extra frames on
+either side and Export MP4 includes only the green selection.
+Repeat near the start and end of a game, with manual trims, and
+with two different combos in one game. Open the result from Activity
+after changing tools. Switch to Dolphin · full match and check the
+playhead and trim in the full replay. Library opens still use the
+whole match. Verify cancellation and retry on each path.
+
+Replay sync and home checks
+
+Use a temporary Windows account and test copies of singles games.
+1. Confirm Overview starts with art off. Turn it on, restart, and verify
+   the skyline has no tower. Turn it off again and restart.
+2. Scan All in a folder of more than 128 replays. Stop the test app
+   before it finishes. Reopen and verify the completed games appear.
+   Resume folder sync. Confirm the total and restart once more.
+3. In a disposable test library, interrupt a summary save. Use Check
+   library and Recover replays. Verify the healthy matches stayed
+   visible and the recovered replay opens. Test a failed save followed
+   by a good game, then Retry saving.
+4. Confirm no additional replay copies are stored when retention is off.
+   Leave Studio minimized beyond five minutes and use it again.
+
+GHOST INPUTS COMBO BROWSER
+
+In Studio and standalone Ghost Inputs, open Browse combos before visiting
+Combo finder. Check search, sorting, a second page and an empty library.
+Filter Combo finder, check two results and edit one name and trim.
+In Ghost Inputs open Selected in Finder and compare both exact frames.
+Open another result and confirm the earlier edit is still available.
+
+Let an auto-render finish with the browser open. Select the Ready result
+and then use Auto-rendered after restart. Check both handles and the
+player port. Confirm no new Dolphin capture starts. Check the saved
+source recovers a missing library replay. Rename and remove a clip in
+another app while browsing. Confirm a stale row cannot open a different
+clip. Test a trim that extends outside the recording and export a short
+selection with audio.
+
+
+Cross-window checks for the Windows desktop build
+
+* Select two batches during startup. Pause after the first and resume.
+  Check the totals from a standalone app. Try a damaged test copy and
+  reimport its original after Verify copies. Use only disposable fixtures.
+* Use the same replay for two Ghost cards with different ports. Recover
+  them from Drafts after restart. Verify both players and trim ranges in
+  the batch review. Preview prepared footage without starting Dolphin.
+* Compare trigger counts in Speed Lab and Wrapped. Import more matches
+  during a two-second search. Verify the result list and Scan new games.
+* Run Arcade analysis with Activity open. Stop and resume, change tools,
+  then return through Recent results and open a later completion.

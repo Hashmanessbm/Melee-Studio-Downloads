@@ -1,0 +1,132 @@
+Melee Studio Desktop source
+
+Build from the desktop folder using Go 1.24.11 or a compatible newer version.
+On Windows x64 run
+
+    go build -buildvcs=false -trimpath -ldflags="-H=windowsgui -s -w" -o "Melee Studio.exe" .
+
+Place Melee Studio.exe next to the Support Files and Standalone Apps
+folders. Standalone executables go inside Standalone Apps. Both layouts
+use Support Files/tools/ffmpeg.exe. An individual build also looks for
+tools/ffmpeg.exe beside the program as in earlier versions. No Go
+installation is needed to use a compiled build. The embedded UI is app.html.
+The generated Windows icon and manifest resources are already included.
+To regenerate the resource file with github.com/akavel/rsrc v0.10.2 run
+
+    rsrc -arch amd64 -ico Studio.ico -manifest Studio.manifest -o resource_windows_amd64.syso
+
+To regenerate app.html from the desktop UI patches and the unmodified
+browser edition in the sibling build folder, run python -X utf8 build.py with
+Python 3.10 or newer. Changes made directly to app.html will be replaced.
+
+    go test -buildvcs=false ./...
+
+Media tests use ffmpeg and ffprobe on PATH. To include the read-only
+Playback distribution check, set TEST_SLIPPI_PLAYBACK to the full path
+of the Playback Dolphin executable. Process fixture tests run on Linux.
+The OS-specific browser launchers and native dialogs are in platform_*.go.
+On Linux, the development build prints the local session URL to stdout.
+Do not share that URL. The replay database defaults to remembering imported matches on this PC.
+
+Version 10.5.1 desktop editions
+
+To reproduce the included executable, build the embedded app.html as is.
+To regenerate the UI, run one of these before building. Use the name of
+the selected program as the executable name.
+
+    python -X utf8 build.py
+    python -X utf8 build.py --program clipper
+    python -X utf8 build.py --ghost
+    python -X utf8 build.py --program cinema
+    python -X utf8 build.py --program montage
+
+The montage ID builds Combo Studio. Name that executable Montage
+Factory.exe in Full editions. Older updaters check for this exact path.
+
+The default builds the full studio. Valid program IDs are clipper, cinema, rhythm,
+ghost, anatomy, broadcast, themes, vertical, montage, dna, rivals, punish,
+wrapped, achievements and speed. All builds include the shared player, input
+display designer and library. The Full edition also exposes Speed Lab
+inside the Melee DNA launcher to preserve existing update paths.
+
+The model renderer runs in WebAssembly inside your local player. The
+compiled model/solid_view.wasm is supplied. To rebuild it from the
+included library sources, install Rust 1.100.1 with wasm32-unknown-unknown
+and run these commands from the desktop directory on Windows.
+
+    cd model
+    cargo test --locked --offline
+    set RUSTFLAGS=--remap-path-prefix=%CD%=./model
+    cargo build --locked --offline --release --target wasm32-unknown-unknown
+    copy /Y target\wasm32-unknown-unknown\release\solid_view.wasm solid_view.wasm
+    cd ..
+    python -X utf8 build.py
+
+Use the appropriate --program option for an individual app. Rebuild the
+Go executable after regenerating the UI. model/.cargo/config.toml uses
+the included dependency sources in model/vendor. No game is needed to
+compile or run the tests. No actual fighter asset is in the source tree.
+
+Shared storage uses standard-library Go and a cross-process file lock.
+The desktop service stores one replay summary per source, one record per
+clip, and immutable media in a shared per-user directory. See replaydb.go
+and vault.go. No database installation or hosted service is required.
+
+For UI regression checks use the checklist next to this file. Run
+    go test -race -count=1 ./...
+on a supported native platform to run the concurrency tests.
+
+The performance profile and encoder test results live in the Performance
+folder next to paths.json. See performance.go and perf_windows.go. Stream
+tickets are generated in memory by the local process and expire with its
+session. See stream.go and ui/performance.js. UI code for video sample
+reads lives in ui/range.js. The two-lane export loop is in ui/batch.js.
+
+Combo finder is included in Studio, Melee Clipper and Ghost Inputs.
+The opt-in queue and ranking live in ui/finder.js. The local desktop
+service checks preferences in finder_settings.go, enforces frame limits
+and manual job priority in background.go and publishes a single durable
+record in autoclip.go. Each process uses transient per-job resources.
+Check the Windows build with GOOS=windows GOARCH=amd64 go test -c.
+
+The v7 account picker and filtered replay view live in ui/profile_picker.js
+and ui/profiles.js. profiles.go stores revisioned PlayerGroups.json beside
+paths.json. clip_accounts.go returns small local headers to identify saved
+clip ports if a match has left the replay catalog. The base source in build
+is intentionally unmodified. build.py uses ui/advanced_badges.py to add
+the Master tier and ui/elite.js to calculate the additional badges.
+
+Background work is scoped to the open page. ui/jobs.js owns the status
+panel. UI hooks in background_sync.py, background_work.py and
+background_reports.py run during build.py. ui/render_jobs.js owns match
+preparation apart from the view. Offline exports use an independent
+editor instance and a pinned replay perspective, with separate canvas
+and playback elements. Closing the whole app can interrupt tasks.
+
+UI source and test commands
+
+The ui/*8 modules add the Barrel layout, built-in backgrounds, output
+formats, finder filters, recap pages, navigation and achievement lists.
+The 26 fighter definitions live in ui/routes8.json. Edit the inputs
+and regenerate app.html before recompiling. The roster checks run on
+the full Studio build with Node 20 or newer.
+
+    node qa/roster.cjs app.html
+    node qa/routes.cjs app.html
+    node qa/signatures.cjs app.html
+
+
+The ui/*9 modules are assembled by build.py. Build the full version when
+running the tests below. library9.go manages local workspace preferences
+and removed clip storage. Use a scratch profile for interactive QA.
+
+    node qa/near.cjs app.html
+    node qa/novelty.cjs app.html
+    node qa/queue.cjs app.html
+
+
+Additional regression checks
+
+    node qa/workflow539.cjs app.html
+    node qa/editor539.cjs app.html
+    node qa/analysis539.cjs app.html
