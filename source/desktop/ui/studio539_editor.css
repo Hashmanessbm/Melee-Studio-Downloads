@@ -1,0 +1,8 @@
+.batch539-note,.timeline539-row small,.timeline539-row span{display:block;color:var(--muted);font-size:12px;line-height:1.5;white-space:normal;overflow-wrap:anywhere}
+.timeline539-row{border:1px solid var(--line,#41434a);padding:12px 14px;border-radius:12px;margin:8px 0;overflow-wrap:anywhere}
+.timeline539-row b{display:block;margin-bottom:4px}
+.timeline539-row small{color:var(--accent,#bcf55c)}
+.timeline539-row button{margin:9px 8px 0 0}
+.timeline539-note{overflow-wrap:anywhere}
+.ed-bar button[data-draft539]{font-size:12px}
+.ed-bar button[data-draft539].has-drafts{color:var(--accent,#bcf55c)}

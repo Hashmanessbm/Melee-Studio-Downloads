@@ -1,0 +1,42 @@
+#updates10 small{margin-left:auto;font:11px var(--mono);color:#a4aec3}
+.up10-bug{text-decoration:none}
+#updates10.highlight,#updates10.highlight svg,#updates10.highlight small{color:var(--accent)}
+#updates10.highlight small{padding:3px 6px;background:#283726;border-radius:5px}
+#notice10{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;background:#1c2921;color:#daf6b4;border-bottom:1px solid #374a32;padding:7px clamp(14px,3vw,48px);font-size:13px}
+#notice10 span{flex:1 1 164px}
+#notice10 button{color:#d0d9cd;font-weight:600;min-height:30px;padding:2px 4px}
+#notice10 button:first-of-type{color:var(--accent)}
+#notice10 button:hover,.up10 a:hover,.up10-help a:hover{color:white;text-decoration:underline}
+.up10 .ds-head{display:flex;align-items:start;justify-content:space-between;gap:12px;overflow-wrap:anywhere}
+.up10 .sq{flex:none;font-size:20px;line-height:1;margin-top:-5px}
+.up10 .ds-main{padding-top:14px;padding-bottom:16px}
+.up10 h2{font-size:23px}
+.up10 .up10-choices{border:none;margin:0 0 12px;padding:0;min-width:0}
+.up10-choices label{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#12151d;cursor:pointer}
+.up10-choices label+label{margin-top:7px}
+.up10-choices label:has(:checked){border-color:#68903b;background:#202a22}
+.up10-choices label:hover{border-color:#8492a6}
+.up10-choices input,.up10 .ds-opt input{width:15px;height:15px;flex:none;margin:0}
+.up10-choices strong{font-size:14px;display:block}
+.up10-choices small{display:block;color:#b3bccc;font-size:12px}
+.up10-choices b{margin-left:auto;text-align:right;font:12px var(--mono);white-space:nowrap;color:#d6deed}
+.up10 .ds-opt{gap:9px;cursor:pointer;margin:12px 0}
+.up10 .ds-value{margin-bottom:12px}
+.up10 .up10-text{white-space:pre-line;max-height:120px;overflow:auto;user-select:text}
+.up10 details{font-size:13px;color:#ecf3fc;padding-bottom:12px}
+.up10 summary{cursor:pointer;font-weight:600}
+.up10 .up10-meta{padding-top:2px;border-top:1px solid var(--line)}
+.up10 .up10-links{display:flex;align-items:center;gap:7px 15px;flex-wrap:wrap}
+.up10 a,.up10-help a{color:var(--cyan);font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.up10 progress{display:block;margin-bottom:6px}
+.up10 .ds-actions .btn:first-child{margin-right:auto}
+.up10 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+@media(max-width:500px){
+ .up10 .ds-head,.up10 .ds-main,.up10 .ds-actions{padding-inline:15px}
+ .up10 .ds-actions{padding-block:12px;gap:6px}
+ .up10 .ds-actions .btn{padding-inline:10px;font-size:12px}
+ .up10 .up10-choices label{gap:7px;padding:10px}
+ .up10 .up10-choices small{font-size:11px}
+ .up10 h2{font-size:20px}
+}
+@media(max-height:430px){.up10 .ds-actions{position:static}}

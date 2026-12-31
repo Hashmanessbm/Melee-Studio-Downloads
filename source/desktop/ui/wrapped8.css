@@ -1,0 +1,27 @@
+.aw-shell .wr8{--aw-lime:var(--story);display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.aw-shell .wr8 .aw-hero:before{background:linear-gradient(110deg,#1b1f2d 23%,#242c41 55%,color-mix(in srgb,var(--story) 29%,#15182c))}
+.aw-shell .wr8 .aw-hero h2{font-size:clamp(36px,7cqw,76px);margin:10px 0 4px}
+.aw-shell .wr8 .aw-hero b{line-height:1.3;font-weight:700;color:var(--story);font-size:17px}
+.aw-shell .wr8 .aw-hero p{margin-top:6px}
+.aw-shell .wr8 .aw-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}
+.aw-shell .wr8 .aw-play b{overflow-wrap:anywhere}
+.aw-shell .wr8-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.aw-shell .wr8-tools .aw-filter button{display:flex;align-items:center;justify-content:center;gap:4px;padding:7px 11px}
+.aw-shell .wr8-tools .aw-pixel{width:21px;height:21px}
+.aw-shell .wr8-tools .aw-filter button[aria-pressed=true]{background:var(--color)}
+.aw-shell .wr8-tools button[aria-pressed=true] .aw-pixel{filter:brightness(.19)}
+.aw-shell .wr8-tools .aw-year select{max-width:100%;min-width:0}
+.aw-shell .wr8-graph{gap:5px}
+.aw-shell .wr8-graph>div{min-width:34px;font-size:11px;white-space:nowrap}
+.aw-shell .wr8-graph .aw-col{width:82%;max-width:70px}
+@container (max-width:740px){
+  .aw-shell .wr8 .aw-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aw-shell .wr8 .aw-stat{padding:6px 14px;border:0}
+  .aw-shell .wr8 .aw-hero h2{font-size:38px}
+  .aw-shell .wr8 .aw-hero b{font-size:15px}
+  .aw-shell .wr8-tools .aw-filter button{flex:1 1 auto}
+}
+@container (max-width:380px){
+  .aw-shell .wr8 .aw-tile{display:none}
+  .aw-shell .wr8 .aw-copy{width:100%}
+}
